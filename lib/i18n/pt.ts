@@ -4,6 +4,7 @@ export const pt: SiteContent = {
   htmlLang: "pt-BR",
   nav: {
     home: "Início",
+    impact: "Resultados",
     about: "Sobre",
     experience: "Experiência",
     projects: "Projetos",
@@ -16,10 +17,10 @@ export const pt: SiteContent = {
     badge: "Disponível para novos projetos",
     titleAccent: "Full Stack Developer.",
     subtitle:
-      "Desenvolvedor Full Stack Pleno. Construo CRMs, integrações com WhatsApp e ERPs, e-commerce, sistemas web e apps Android e iOS em Flutter, do banco de dados à publicação nas lojas.",
+      "Em dois meses na Óticas Brasil, coloquei no ar um CRM e um e-commerce que cortaram mais de R$ 340 mil por ano em mensalidades. Trabalho com TypeScript, do banco de dados ao deploy.",
     ctaProjects: "Ver projetos",
-    ctaCv: "Baixar CV",
   },
+  cv: { label: "Baixar CV", pt: "Português", en: "Inglês" },
   copyEmail: { button: "Copiar e-mail", copied: "E-mail copiado!", ariaLabel: "Copiar e-mail" },
   about: {
     eyebrow: "Sobre",
@@ -30,12 +31,11 @@ export const pt: SiteContent = {
     tagline: "Desenvolvedor Full Stack Pleno · Next.js, Node.js e PostgreSQL",
     bio1Before: "Hoje cuido de todo o ecossistema digital da",
     bio1After:
-      ": CRM, automações de marketing, WhatsApp Cloud API, integração com o ERP VMSET (Oracle) e o novo e-commerce.",
+      ": criei do zero o CRM com IA que centraliza atendimento, campanhas, cobrança e inteligência comercial, e o e-commerce ligado ao ERP.",
     bio2Before: "Em paralelo, evoluo o",
     bio2Middle: "para a Avodah Optical e sou co-fundador da",
     bio2After:
       ", onde construímos software sob medida. Gosto de código tipado, infraestrutura simples e entregas que chegam em produção.",
-    ctaCv: "Baixar currículo",
     ctaExperience: "Ver experiência",
     ctaWhatsapp: "Falar no WhatsApp",
     whatsappMessage: "Olá, Christofer! Vi seu portfólio e gostaria de conversar.",
@@ -50,7 +50,7 @@ export const pt: SiteContent = {
     stackTitle: "Stack do dia a dia",
   },
   stats: [
-    { value: "+4", label: "anos entregando software em produção" },
+    { value: "6", label: "ferramentas pagas substituídas por um CRM próprio" },
     { value: "+600", label: "endpoints REST em um único produto" },
     { value: "2", label: "ERPs integrados (VMSET e WinThor)" },
   ],
@@ -86,6 +86,76 @@ export const pt: SiteContent = {
       text: "Como co-founder da Comply, penso em prazo, custo e resultado para o cliente, não só em código.",
     },
   ],
+  impact: {
+    eyebrow: "Resultados",
+    title: "Dois meses, dois sistemas no ar.",
+    description:
+      "Entrei na Óticas Brasil em outubro de 2026. Desde então, substituí sete mensalidades por um CRM e um e-commerce próprios, usados no dia a dia da rede de lojas.",
+    kpis: [
+      { value: "R$ 340 mil", label: "por ano a menos em mensalidades de software" },
+      { value: "R$ 470 mil+", label: "em vendas vindas de conversas no CRM, em 21 dias" },
+      { value: "R$ 230 mil+", label: "em vendas vindas de campanhas do CRM, em 21 dias" },
+    ],
+    footnote:
+      "Vendas de 1 a 21 de dezembro de 2026, os primeiros 21 dias do CRM em operação. Economia: R$ 328.680 com o CRM e R$ 12.000 com o e-commerce por ano.",
+    archTitle: "Arquitetura dos dois sistemas",
+    archText:
+      "TypeScript de ponta a ponta, em containers Docker num servidor Linux dedicado. PgBouncer gerencia as conexões com o PostgreSQL, Redis faz o cache e cada deploy entra no ar sem derrubar o sistema.",
+    crm: {
+      kind: "CRM com IA",
+      title: "Um CRM no lugar de seis ferramentas",
+      summary:
+        "Atendimento, marketing, cobrança e gestão ficavam espalhados em contratos separados. Hoje tudo acontece no mesmo sistema, com os dados do ERP.",
+      points: [
+        {
+          title: "Atendimento e vendas no WhatsApp",
+          text: "A IA consulta o estoque, lê fotos e receitas e passa a conversa para um vendedor quando precisa.",
+        },
+        {
+          title: "Campanhas com venda atribuída",
+          text: "Cada disparo mostra quem comprou depois e quanto a campanha faturou.",
+        },
+        {
+          title: "Por que a venda subiu ou caiu",
+          text: "O painel explica as variações por loja, produto e perfil de cliente, como faixa etária. Dispensa o Power BI.",
+        },
+        {
+          title: "O que comprar e o que remanejar",
+          text: "Aponta estoque sobrando ou faltando e indica de qual loja a peça sai e para qual vai.",
+        },
+      ],
+      replacedTitle: "O que saiu de cena",
+      replaced: [
+        { tool: "SellFlux", use: "Atendimento no WhatsApp" },
+        { tool: "Selbie", use: "Campanhas no WhatsApp" },
+        { tool: "IndeCX", use: "Pesquisas de NPS" },
+        { tool: "Suri", use: "Régua de cobrança" },
+        { tool: "BuzzLead", use: "Indicações premiadas" },
+        { tool: "ClearSale", use: "Antifraude" },
+      ],
+      replacedTotal: "R$ 27.390 por mês que deixaram de ser pagos",
+    },
+    shop: {
+      kind: "E-commerce",
+      title: "Uma loja virtual que conversa com o ERP",
+      summary:
+        "Loja completa, do catálogo ao painel administrativo, no lugar de uma plataforma de R$ 1.000 por mês.",
+      points: [
+        {
+          title: "Feita para vender",
+          text: "Ofertas relâmpago, kits, cupons, indicação premiada, compra sem cadastro e quiz para escolher os óculos.",
+        },
+        {
+          title: "Ligada ao CRM",
+          text: "Sacola abandonada, Pix pendente e produto de volta ao estoque viram mensagem no WhatsApp.",
+        },
+      ],
+      cta: "Visitar a loja",
+      imageAlt: "Página inicial da loja virtual da Óticas Brasil",
+      flowTitle: "Do pagamento à entrega, sem digitação",
+      flow: ["Pagamento aprovado", "Pedido gravado e faturado no ERP via API", "Etiqueta dos Correios gerada", "Cliente acompanha o rastreio no site"],
+    },
+  },
   experience: {
     eyebrow: "Experiência",
     title: "Onde venho construindo.",
@@ -93,14 +163,15 @@ export const pt: SiteContent = {
     items: {
       oticas: {
         role: "Full Stack Developer",
-        period: "Atual",
-        summary: "Todo o ecossistema digital da rede: CRM, e-commerce e integrações.",
+        period: "Out 2026 · Atual",
+        summary:
+          "Criei do zero o CRM e o e-commerce da rede. Juntos, eliminaram R$ 340 mil por ano em mensalidades de software.",
         highlights: [
-          "CRM com IA consultiva",
-          "WhatsApp Cloud API",
-          "ERP VMSET (Oracle)",
-          "Automação de marketing",
-          "Novo e-commerce",
+          "6 ferramentas substituídas",
+          "R$ 470 mil+ em vendas por conversas",
+          "R$ 230 mil+ em vendas por campanhas",
+          "Pedidos faturados no ERP via API",
+          "Deploy sem downtime",
         ],
       },
       avodah: {
@@ -117,13 +188,13 @@ export const pt: SiteContent = {
       },
       bluetech: {
         role: "Full Stack Developer",
-        period: "2025",
+        period: "Dez 2025 a set 2026",
         summary: "Sistemas corporativos de RH e gestão.",
         highlights: ["React / Next.js", "Reconhecimento facial", "App de ponto em Flutter", "APIs REST na AWS"],
       },
       r3: {
         role: "Analista de Sistemas & Full Stack Developer",
-        period: "2024",
+        period: "Out 2024 a dez 2025",
         summary: "Sistemas internos e integrações com ERP.",
         highlights: ["Sistemas web internos", "Integração ERP WinThor"],
       },
@@ -137,6 +208,11 @@ export const pt: SiteContent = {
     open: "Abrir",
     previewAlt: "Prévia do projeto",
     items: {
+      oticas: {
+        title: "Óticas Brasil",
+        description:
+          "E-commerce completo integrado ao ERP e ao CRM da rede: checkout, frete dos Correios, ofertas, indicação premiada e painel administrativo.",
+      },
       people: {
         title: "Valeris People",
         description:
@@ -208,7 +284,7 @@ export const pt: SiteContent = {
     eyebrow: "Stack",
     title: "Ferramentas que uso em produção.",
     description:
-      "Next.js, React e TypeScript no front; Node.js, PostgreSQL e ORMs no back; Docker, Linux VPS, PM2 e Cloudflare na infra, com automações em Bash, Node.js e Python.",
+      "Next.js, React e TypeScript no front; Node.js, PostgreSQL e ORMs no back; Docker, Linux, PgBouncer, Redis e Cloudflare na infra, com automações em Bash, Node.js e Python.",
   },
   mobile: {
     eyebrow: "Mobile",

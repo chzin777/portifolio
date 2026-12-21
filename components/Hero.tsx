@@ -2,13 +2,14 @@
 
 import { motion, useMotionValue, useSpring, type Variants } from "framer-motion";
 import type { MouseEvent } from "react";
-import { LuArrowRight, LuDownload } from "react-icons/lu";
+import { LuArrowRight } from "react-icons/lu";
 import { BsGithub, BsLinkedin } from "react-icons/bs";
 import { profile } from "@/lib/data";
 import { useSectionInView } from "@/lib/hooks";
 import { useActiveSectionContext } from "@/context/active-section-context";
 import { useLanguage } from "@/context/language-context";
 import CopyEmailButton from "./ui/CopyEmailButton";
+import CvDownload from "./ui/CvDownload";
 import HeroOrbit from "./HeroOrbit";
 
 const container: Variants = {
@@ -129,14 +130,7 @@ export default function Hero() {
             {t.hero.ctaProjects}
             <LuArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
           </a>
-          <a
-            href={profile.cv}
-            download
-            className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-medium text-zinc-200 transition-colors duration-300 hover:border-white/20 hover:bg-white/[0.06] sm:w-auto"
-          >
-            {t.hero.ctaCv}
-            <LuDownload className="transition-transform duration-300 group-hover:translate-y-0.5" />
-          </a>
+          <CvDownload className="w-full sm:w-auto" />
         </motion.div>
 
         <motion.div variants={item} className="mt-6 flex flex-wrap items-center justify-center gap-3 lg:justify-start">

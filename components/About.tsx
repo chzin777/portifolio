@@ -6,7 +6,6 @@ import { BsWhatsapp } from "react-icons/bs";
 import {
   LuArrowRight,
   LuBriefcase,
-  LuDownload,
   LuGraduationCap,
   LuLayers,
   LuLightbulb,
@@ -21,6 +20,7 @@ import { useActiveSectionContext } from "@/context/active-section-context";
 import { useLanguage } from "@/context/language-context";
 import SectionHeading from "./ui/SectionHeading";
 import SpotlightCard from "./ui/SpotlightCard";
+import CvDownload from "./ui/CvDownload";
 import Reveal from "./ui/Reveal";
 
 const currentRoles = experienceBase.filter((exp) => exp.current);
@@ -85,14 +85,7 @@ export default function About() {
                     <BsWhatsapp className="text-base" aria-hidden />
                     {a.ctaWhatsapp}
                   </a>
-                  <a
-                    href={profile.cv}
-                    download
-                    className="group/btn inline-flex items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-ink-950 transition-transform duration-300 hover:scale-[1.03]"
-                  >
-                    {a.ctaCv}
-                    <LuDownload className="transition-transform duration-300 group-hover/btn:translate-y-0.5" />
-                  </a>
+                  <CvDownload />
                   <a
                     href="#experience"
                     onClick={() => {

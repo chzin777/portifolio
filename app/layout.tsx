@@ -8,10 +8,16 @@ import Footer from "@/components/Footer";
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
 
+const title = "Christofer Henrique | Desenvolvedor Full Stack";
+const description =
+  "Desenvolvedor Full Stack em TypeScript. Criei um CRM com IA e um e-commerce que cortaram mais de R$ 340 mil por ano em mensalidades de software.";
+
 export const metadata: Metadata = {
-  title: "Christofer Henrique | Desenvolvedor Full Stack Pleno",
-  description:
-    "Christofer Henrique, Desenvolvedor Full Stack Pleno. CRMs, integrações com WhatsApp e ERPs, e-commerce e sistemas web com Next.js, Node.js, PostgreSQL e Docker.",
+  metadataBase: new URL("https://christoferhenrique.vercel.app"),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: { title, description, url: "/", type: "website", locale: "pt_BR", images: ["/eu.jpg"] },
 };
 
 export const viewport: Viewport = {

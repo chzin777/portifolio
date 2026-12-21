@@ -25,7 +25,7 @@ import {
 } from "react-icons/si";
 import { TbDatabaseCog } from "react-icons/tb";
 
-export const sectionIds = ["home", "about", "experience", "projects", "stack", "contact"] as const;
+export const sectionIds = ["home", "impact", "about", "experience", "projects", "stack", "contact"] as const;
 export type SectionId = (typeof sectionIds)[number];
 
 export const profile = {
@@ -38,7 +38,10 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/christofer-henrique-43366725b/",
   github: "https://github.com/chzin777",
   githubUser: "chzin777",
-  cv: "/CV.pdf",
+  cv: {
+    pt: "/cv/Christofer-Henrique-Curriculo-PT.pdf",
+    en: "/cv/Christofer-Henrique-Resume-EN.pdf",
+  },
   photo: "/eu.jpg",
 } as const;
 
@@ -67,7 +70,8 @@ export const experienceBase: readonly ExperienceBase[] = [
     logo: "/logos/oticas.png",
     accent: "129 140 248",
     current: true,
-    tags: ["Next.js", "TypeScript", "PostgreSQL", "Oracle", "Docker", "WhatsApp API"],
+    url: "https://oticasbrasil.com.br",
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "PgBouncer", "Redis", "Oracle", "Docker", "WhatsApp API"],
   },
   {
     id: "avodah",
@@ -108,6 +112,7 @@ export const experienceBase: readonly ExperienceBase[] = [
 ] as const;
 
 export const projectIds = [
+  "oticas",
   "gaia",
   "studiomova",
   "monster",
@@ -133,6 +138,13 @@ export type ProjectBase = {
 };
 
 export const projectBase: readonly ProjectBase[] = [
+  {
+    id: "oticas",
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "Redis", "Docker", "ERP"],
+    imageUrl: "/projects/oticas.webp",
+    projectUrl: "https://oticasbrasil.com.br",
+    featured: true,
+  },
   {
     id: "gaia",
     tags: ["Next.js", "Landing page", "SEO"],

@@ -4,5 +4,8 @@
   "buildCommand": "npm run build",
   "outputDirectory": ".next",
   "installCommand": "npm ci",
+  "redirects": [
+    { "source": "/CV.pdf", "destination": "/cv/Christofer-Henrique-Curriculo-PT.pdf", "permanent": false }
+  ],
   "regions": ["sfo1"]
 }

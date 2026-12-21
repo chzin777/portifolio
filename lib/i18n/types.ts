@@ -12,6 +12,13 @@ export type ExperienceText = {
   highlights: readonly string[];
 };
 
+export type ImpactCase = {
+  kind: string;
+  title: string;
+  summary: string;
+  points: readonly { title: string; text: string }[];
+};
+
 export type SiteContent = {
   htmlLang: string;
   nav: Record<SectionId, string>;
@@ -22,8 +29,8 @@ export type SiteContent = {
     titleAccent: string;
     subtitle: string;
     ctaProjects: string;
-    ctaCv: string;
   };
+  cv: { label: string; pt: string; en: string };
   copyEmail: { button: string; copied: string; ariaLabel: string };
   about: Heading & {
     greeting: string;
@@ -33,7 +40,6 @@ export type SiteContent = {
     bio2Before: string;
     bio2Middle: string;
     bio2After: string;
-    ctaCv: string;
     ctaExperience: string;
     ctaWhatsapp: string;
     whatsappMessage: string;
@@ -50,6 +56,18 @@ export type SiteContent = {
   stats: readonly { value: string; label: string }[];
   education: readonly { kind: string; period: string; course: string; school: string }[];
   strengths: readonly { title: string; text: string }[];
+  impact: Heading & {
+    kpis: readonly { value: string; label: string }[];
+    footnote: string;
+    archTitle: string;
+    archText: string;
+    crm: ImpactCase & {
+      replacedTitle: string;
+      replaced: readonly { tool: string; use: string }[];
+      replacedTotal: string;
+    };
+    shop: ImpactCase & { cta: string; imageAlt: string; flowTitle: string; flow: readonly string[] };
+  };
   experience: Heading & { items: Record<ExperienceId, ExperienceText> };
   projects: Heading & {
     featured: string;
