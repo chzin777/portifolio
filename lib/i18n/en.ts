@@ -17,7 +17,7 @@ export const en: SiteContent = {
     badge: "Available for new projects",
     titleAccent: "Full Stack Developer.",
     subtitle:
-      "In two months at Óticas Brasil, I shipped a CRM and an online store that cut more than R$340K a year in software fees. I work in TypeScript, from database to deploy.",
+      "I build web systems end to end with TypeScript, React, Node.js and PostgreSQL. My latest work, an AI-powered CRM and an online store, eliminated R$340K a year in software costs.",
     ctaProjects: "View projects",
   },
   cv: { label: "Download CV", pt: "Portuguese", en: "English" },

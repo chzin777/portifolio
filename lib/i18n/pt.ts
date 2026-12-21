@@ -15,9 +15,9 @@ export const pt: SiteContent = {
   languageSwitch: "Mudar idioma",
   hero: {
     badge: "Disponível para novos projetos",
-    titleAccent: "Full Stack Developer.",
+    titleAccent: "Desenvolvedor Full Stack.",
     subtitle:
-      "Em dois meses na Óticas Brasil, coloquei no ar um CRM e um e-commerce que cortaram mais de R$ 340 mil por ano em mensalidades. Trabalho com TypeScript, do banco de dados ao deploy.",
+      "Desenvolvo sistemas web de ponta a ponta com TypeScript, React, Node.js e PostgreSQL. Meu trabalho mais recente, um CRM com IA e um e‑commerce, eliminou R$ 340 mil por ano em custos de software.",
     ctaProjects: "Ver projetos",
   },
   cv: { label: "Baixar CV", pt: "Português", en: "Inglês" },
@@ -162,7 +162,7 @@ export const pt: SiteContent = {
     description: "Três frentes ativas hoje e uma trajetória sempre perto da operação do negócio.",
     items: {
       oticas: {
-        role: "Full Stack Developer",
+        role: "Desenvolvedor Full Stack",
         period: "Out 2026 · Atual",
         summary:
           "Criei do zero o CRM e o e-commerce da rede. Juntos, eliminaram R$ 340 mil por ano em mensalidades de software.",
@@ -175,7 +175,7 @@ export const pt: SiteContent = {
         ],
       },
       avodah: {
-        role: "Full Stack Developer (Contrato)",
+        role: "Desenvolvedor Full Stack (Contrato)",
         period: "Atual",
         summary: "Arquitetura do Avodah SAC, hub de atendimento da distribuidora.",
         highlights: ["Hub de atendimento", "Integração com WhatsApp", "CRM de vendas", "Base de conhecimento"],
@@ -187,13 +187,13 @@ export const pt: SiteContent = {
         highlights: ["Landing pages de conversão", "SaaS sob medida", "Deploy e infraestrutura"],
       },
       bluetech: {
-        role: "Full Stack Developer",
+        role: "Desenvolvedor Full Stack",
         period: "Dez 2025 a set 2026",
         summary: "Sistemas corporativos de RH e gestão.",
         highlights: ["React / Next.js", "Reconhecimento facial", "App de ponto em Flutter", "APIs REST na AWS"],
       },
       r3: {
-        role: "Analista de Sistemas & Full Stack Developer",
+        role: "Analista de Sistemas & Desenvolvedor Full Stack",
         period: "Out 2024 a dez 2025",
         summary: "Sistemas internos e integrações com ERP.",
         highlights: ["Sistemas web internos", "Integração ERP WinThor"],

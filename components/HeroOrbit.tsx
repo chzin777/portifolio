@@ -111,13 +111,16 @@ export default function HeroOrbit({ pointerX, pointerY }: Props) {
 
         {/* núcleo com a foto */}
         <div
-          className="preserve-3d absolute left-1/2 top-1/2 h-36 w-36"
+          className="absolute left-1/2 top-1/2 p-14"
           style={{ transform: "translate(-50%, -50%) translateZ(60px)" }}
         >
+          {/* a folga (p-14) evita que o brilho e o anel sejam cortados na borda da camada 3D */}
+          <div className="relative h-36 w-36">
           <div className="orbit-spin absolute -inset-1.5 rounded-full bg-[conic-gradient(from_0deg,#818cf8,#22d3ee,#34d399,#818cf8)] opacity-90 [--orbit-duration:6s]" />
           <div className="absolute -inset-1.5 rounded-full bg-[conic-gradient(from_0deg,#818cf8,#22d3ee,#34d399,#818cf8)] opacity-60 blur-xl" />
           <div className="relative h-full w-full overflow-hidden rounded-full border-4 border-ink-950">
             <Image src={profile.photo} alt="" fill sizes="144px" className="object-cover" priority />
+          </div>
           </div>
         </div>
       </motion.div>
