@@ -33,7 +33,7 @@ function ProjectCard({ project }: { project: ProjectBase }) {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-ink-900/80 via-transparent to-transparent" />
           {project.featured && (
-            <span className="absolute left-4 top-4 rounded-full border border-indigo-300/30 bg-ink-950/70 px-2.5 py-1 text-[11px] font-medium text-indigo-200 backdrop-blur-md">
+            <span className="absolute left-4 top-4 rounded-full border border-indigo-300/30 bg-ink-950/90 px-2.5 py-1 text-[11px] font-medium text-indigo-200">
               {t.projects.featured}
             </span>
           )}

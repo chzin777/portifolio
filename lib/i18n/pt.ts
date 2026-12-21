@@ -20,7 +20,7 @@ export const pt: SiteContent = {
       "Desenvolvo sistemas web de ponta a ponta com TypeScript, React, Node.js e PostgreSQL. Meu trabalho mais recente, um CRM com IA e um e‑commerce, eliminou R$ 340 mil por ano em custos de software.",
     ctaProjects: "Ver projetos",
   },
-  cv: { label: "Baixar CV", pt: "Português", en: "Inglês" },
+  cv: { label: "Baixar currículo", other: "Versão em inglês" },
   copyEmail: { button: "Copiar e-mail", copied: "E-mail copiado!", ariaLabel: "Copiar e-mail" },
   about: {
     eyebrow: "Sobre",

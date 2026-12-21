@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import type { CSSProperties } from "react";
 import { techStack, type Tech } from "@/lib/data";
 import { useSectionInView } from "@/lib/hooks";
+import { usePauseOffscreen } from "@/lib/motion";
 import { useLanguage } from "@/context/language-context";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
@@ -36,8 +37,9 @@ function TechTile({ tech }: { tech: Tech }) {
 
 function MarqueeRow({ items, reverse = false }: { items: readonly Tech[]; reverse?: boolean }) {
   const doubled = [...items, ...items];
+  const rowRef = usePauseOffscreen<HTMLDivElement>();
   return (
-    <div className="mask-fade-x group/marquee flex overflow-hidden">
+    <div ref={rowRef} className="mask-fade-x group/marquee flex overflow-hidden">
       <ul
         aria-hidden
         className={`flex w-max shrink-0 gap-3 py-1.5 will-change-transform group-hover/marquee:[animation-play-state:paused] motion-reduce:animate-none ${

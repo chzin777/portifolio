@@ -20,7 +20,7 @@ export const en: SiteContent = {
       "I build web systems end to end with TypeScript, React, Node.js and PostgreSQL. My latest work, an AI-powered CRM and an online store, eliminated R$340K a year in software costs.",
     ctaProjects: "View projects",
   },
-  cv: { label: "Download CV", pt: "Portuguese", en: "English" },
+  cv: { label: "Download CV", other: "Portuguese version" },
   copyEmail: { button: "Copy email", copied: "Email copied!", ariaLabel: "Copy email" },
   about: {
     eyebrow: "About",

@@ -42,6 +42,7 @@ export default function Hero() {
   const tiltY = useSpring(py, { stiffness: 60, damping: 18 });
 
   function handleMove(e: MouseEvent<HTMLElement>) {
+    if (document.documentElement.classList.contains("lite")) return;
     const rect = e.currentTarget.getBoundingClientRect();
     mx.set(e.clientX - rect.left - SPOT / 2);
     my.set(e.clientY - rect.top - SPOT / 2);
@@ -69,7 +70,7 @@ export default function Hero() {
             background: "radial-gradient(circle, rgba(99,102,241,0.18), transparent 65%)",
           }}
         />
-        <div className="absolute -left-[15%] top-[-30%] h-[48rem] w-[48rem] rounded-full bg-[radial-gradient(circle,rgba(79,70,229,0.22),transparent_65%)] will-change-transform motion-safe:animate-aurora" />
+        <div className="absolute -left-[15%] top-[-30%] h-[48rem] w-[48rem] rounded-full bg-[radial-gradient(circle,rgba(79,70,229,0.22),transparent_65%)]" />
         <div className="absolute -right-[15%] top-[0%] h-[40rem] w-[40rem] rounded-full bg-[radial-gradient(circle,rgba(6,182,212,0.12),transparent_65%)]" />
         <div className="absolute bottom-[-35%] left-[25%] h-[38rem] w-[38rem] rounded-full bg-[radial-gradient(circle,rgba(16,185,129,0.1),transparent_65%)]" />
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-ink-950" />

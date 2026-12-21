@@ -74,9 +74,26 @@
   transform-style: preserve-3d;
 }
 
+@keyframes phone-float {
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.phone-float {
+  animation: phone-float 6s ease-in-out infinite;
+}
+
+/* Fora da tela (.anim-off) ou em máquina lenta (.lite): as animações contínuas param. */
+.anim-off *,
+.lite :is(.orbit-spin, .orbit-spin-reverse, .phone-float, .animate-marquee, .animate-marquee-reverse) {
+  animation-play-state: paused !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .orbit-spin,
-  .orbit-spin-reverse {
+  .orbit-spin-reverse,
+  .phone-float {
     animation: none;
   }
 }

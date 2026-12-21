@@ -20,7 +20,7 @@ export default function Navbar() {
     >
       <nav
         aria-label={t.navLabel}
-        className="flex max-w-full items-center rounded-full border border-white/10 bg-ink-950/60 p-1 shadow-[0_8px_30px_rgba(0,0,0,0.35)] backdrop-blur-md"
+        className="isolate flex max-w-full items-center rounded-full border border-white/10 bg-ink-950/95 p-1 shadow-[0_8px_30px_rgba(0,0,0,0.35)]"
       >
         <ul className="no-scrollbar flex min-w-0 items-center gap-0.5 overflow-x-auto">
           {sectionIds.map((id) => {

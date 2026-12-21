@@ -6,6 +6,7 @@ import type { MouseEvent, ReactNode } from "react";
 import { SiAndroid, SiApple, SiAppstore, SiFlutter, SiGoogleplay } from "react-icons/si";
 import { LuBattery, LuScanFace, LuSignal, LuStar, LuWifi } from "react-icons/lu";
 import { useLanguage } from "@/context/language-context";
+import { usePauseOffscreen } from "@/lib/motion";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
 
@@ -25,10 +26,9 @@ function Phone({ children, className, rotate, floatDelay = 0 }: PhoneProps) {
   const edge = Array.from({ length: 7 }, (_, i) => `${dir * (i + 1)}px ${i + 1}px 0 #1c1c24`).join(", ");
 
   return (
-    <motion.div
-      className={clsx("absolute [transform-style:preserve-3d]", className)}
-      animate={{ y: [0, -12, 0] }}
-      transition={{ duration: 6, repeat: Infinity, ease: "easeInOut", delay: floatDelay }}
+    <div
+      className={clsx("phone-float absolute [transform-style:preserve-3d]", className)}
+      style={{ animationDelay: `${floatDelay}s` }}
     >
       <div
         className="relative h-[400px] w-[196px] rounded-[2.4rem] border border-white/15 bg-[#0b0b10] p-[9px] sm:h-[460px] sm:w-[224px]"
@@ -51,7 +51,7 @@ function Phone({ children, className, rotate, floatDelay = 0 }: PhoneProps) {
         <span aria-hidden className="absolute -left-[3px] top-20 h-8 w-[3px] rounded-l bg-white/15" />
         <span aria-hidden className="absolute -left-[3px] top-32 h-12 w-[3px] rounded-l bg-white/15" />
       </div>
-    </motion.div>
+    </div>
   );
 }
 
@@ -179,7 +179,10 @@ export default function MobileApps() {
   const rotateY = useSpring(useTransform(mx, [-0.5, 0.5], [-10, 10]), { stiffness: 120, damping: 18 });
   const rotateX = useSpring(useTransform(my, [-0.5, 0.5], [8, -8]), { stiffness: 120, damping: 18 });
 
+  const stageRef = usePauseOffscreen<HTMLDivElement>();
+
   function handleMove(e: MouseEvent<HTMLDivElement>) {
+    if (document.documentElement.classList.contains("lite")) return;
     const rect = e.currentTarget.getBoundingClientRect();
     mx.set((e.clientX - rect.left) / rect.width - 0.5);
     my.set((e.clientY - rect.top) / rect.height - 0.5);
@@ -236,6 +239,7 @@ export default function MobileApps() {
         {/* Palco 3D */}
         <Reveal y={40}>
           <div
+            ref={stageRef}
             onMouseMove={handleMove}
             onMouseLeave={handleLeave}
             className="relative mx-auto h-[480px] w-full max-w-[460px] [perspective:1400px] sm:h-[540px]"

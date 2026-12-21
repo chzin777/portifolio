@@ -52,7 +52,7 @@ export default function LanguageModal() {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
         >
-          <div aria-hidden className="absolute inset-0 bg-ink-950/70 backdrop-blur-sm" />
+          <div aria-hidden className="absolute inset-0 bg-ink-950/85" />
 
           <motion.div
             role="dialog"

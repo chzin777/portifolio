@@ -30,7 +30,7 @@ export type SiteContent = {
     subtitle: string;
     ctaProjects: string;
   };
-  cv: { label: string; pt: string; en: string };
+  cv: { label: string; other: string };
   copyEmail: { button: string; copied: string; ariaLabel: string };
   about: Heading & {
     greeting: string;
