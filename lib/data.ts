@@ -42,7 +42,7 @@ export const profile = {
     pt: "/cv/Christofer-Henrique-Curriculo-PT.pdf",
     en: "/cv/Christofer-Henrique-Resume-EN.pdf",
   },
-  photo: "/eu.jpg",
+  photo: "/christofer.jpg",
 } as const;
 
 export const experienceIds = ["oticas", "avodah", "comply", "bluetech", "r3"] as const;

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/" },
-  openGraph: { title, description, url: "/", type: "website", locale: "pt_BR", images: ["/eu.jpg"] },
+  openGraph: { title, description, url: "/", type: "website", locale: "pt_BR", images: ["/christofer.jpg"] },
 };
 
 export const viewport: Viewport = {
